@@ -44,6 +44,11 @@ https://hughsie.github.io/oars/index.html
 -->
   <content_rating type="oars-1.0" />
   <releases>
+    <release version="0.5.5" date="2026-12-20">
+      <description>
+        <ul>git: upgrade libgit2, needed for subfolder git worktrees</ul>
+      </description>
+    </release>
     <release version="0.5.3" date="2021-07-10">
       <description>
         <ul>update freedesktop runtime 19.08 to 20.08</ul>
